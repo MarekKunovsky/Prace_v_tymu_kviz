@@ -48,6 +48,7 @@ public class Kviz
 
         hrac.ZapisVysledek(skore.Value);
         Console.WriteLine($"Výsledek pro {hrac.Jmeno}: {skore}/{PocetOtazekVKole}");
+        Console.WriteLine($"Odehrané hry: {hrac.PocetHer} | Osobní rekord: {hrac.NejlepsiSkore}/{PocetOtazekVKole}");
     }
 
     private Hrac? VyberHrace()
