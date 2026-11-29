@@ -41,10 +41,13 @@ public class Kviz
         Console.WriteLine($"Kolo: {hrac.Jmeno} – {vybraneOtazky[0].NazevObtiznosti} obtížnost");
 
         int? skore = OdehrajKolo(vybraneOtazky);
-        if (skore is not null)
+        if (skore is null)
         {
-            Console.WriteLine($"Získané body: {skore}/{PocetOtazekVKole}");
+            return;
         }
+
+        hrac.ZapisVysledek(skore.Value);
+        Console.WriteLine($"Výsledek pro {hrac.Jmeno}: {skore}/{PocetOtazekVKole}");
     }
 
     private Hrac? VyberHrace()
