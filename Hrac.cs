@@ -11,4 +11,13 @@ public class Hrac
         ArgumentException.ThrowIfNullOrWhiteSpace(jmeno);
         Jmeno = jmeno.Trim();
     }
+
+    internal void ZapisVysledek(int skore)
+    {
+        PocetHer++;
+        if (skore > NejlepsiSkore)
+        {
+            NejlepsiSkore = skore;
+        }
+    }
 }
