@@ -12,8 +12,8 @@ změny ostatních členů.
 ## Členové týmu
 
 - **MarekKunovsky** – správce repozitáře, hlavní menu a průběh hry (`Program.cs`, `Kviz.cs`).
-- **strestik** – otázky (`Otazka.cs`, `SpravaOtazek.cs`, `UkazkoveOtazky.cs`), navržená role správce úkolů.
-- **Listik2009** – hráči (`Hrac.cs`, `SpravaHracu.cs`), navržená role správce dokumentace a testů.
+- **strestik** – správce úkolů, otázky (`Otazka.cs`, `SpravaOtazek.cs`, `UkazkoveOtazky.cs`).
+- **Listik2009** – správce dokumentace a testů, hráči (`Hrac.cs`, `SpravaHracu.cs`).
 
 ## Téma kvízu
 
@@ -22,7 +22,7 @@ a vybere ze čtyř možností stát, ke kterému město patří.
 Před každým kolem si hráč vybere lehkou, střední nebo těžkou obtížnost.
 Program ze seznamu náhodně vybere pět různých otázek stejné obtížnosti.
 
-## Plánované funkce
+## Funkce programu
 
 - Přidávání, vypisování a mazání otázek.
 - Registrace a výpis hráčů.
@@ -37,7 +37,7 @@ Program ze seznamu náhodně vybere pět různých otázek stejné obtížnosti.
 
 ## Dohoda o spolupráci
 
-1. Pro domluvu používáme **[DOPLŇ DOMLUVENÝ KANÁL]**.
+1. Pro domluvu používáme **Microsoft Teams**.
 2. Větev pro úkol pojmenujeme `ukol-<číslo>-<popis>`, například `ukol-5-pridani-otazky`. Pro první README používáme větev `readme`.
 3. Zprávy commitů píšeme česky a popíšeme v nich konkrétní změnu.
 4. Změnu posíláme z pracovní větve do `main` přes pull request. V popisu uvedeme číslo úkolu, co se změnilo a co jsme ověřili.
@@ -52,5 +52,3 @@ Program ze seznamu náhodně vybere pět různých otázek stejné obtížnosti.
 5. Volbou **0 – Konec** program ukončíš.
 
 Hráči, výsledky a změny v otázkách jsou v paměti po dobu běhu programu. Po spuštění se znovu načtou ukázková data.
-
-Projekt je zatím rozpracovaný.
